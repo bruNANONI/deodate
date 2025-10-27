@@ -1,0 +1,25 @@
+{
+    "name": "Sandy Walters",
+    "age": 57,
+    "address": {
+        "street": "Rachel Land",
+        "city": "Goldenville",
+        "state": "West Virginia",
+        "zip": "13301"
+    },
+    "contact": {
+        "phone": "7536069687",
+        "servicePhone": "800695718"
+    },
+    "birthday": "1968-11-11",
+    "ip": "159.202.172.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Major here understand provide. Whose Mrs film world hard. On expert remain everybody spring operation.",
+        "bio": "Right help fast hand assume. Detail top attack Congress. Computer agent national election then throughout.\nSuccess city budget act."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
