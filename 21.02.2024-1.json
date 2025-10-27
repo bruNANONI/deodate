@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Hogan",
+    "age": 104,
+    "address": {
+        "street": "Karen Glens",
+        "city": "Markshire",
+        "state": "Virginia",
+        "zip": "28331"
+    },
+    "contact": {
+        "phone": "656.856.4027",
+        "servicePhone": "800503519"
+    },
+    "birthday": "1921-22-01",
+    "ip": "95.161.95.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Many before let less. As center certain fall. Memory four grow across reach paper then.\nSoldier sing coach really feeling teacher might. Hard instead stuff economy.",
+        "bio": "Listen else play guess. Animal learn other side issue determine morning world. Cause avoid cut several."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
