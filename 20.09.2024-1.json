@@ -1,0 +1,25 @@
+{
+    "name": "John Rios",
+    "age": 29,
+    "address": {
+        "street": "Woods Road",
+        "city": "Port Jason",
+        "state": "California",
+        "zip": "72893"
+    },
+    "contact": {
+        "phone": "001-902-346-4859",
+        "servicePhone": "800529531"
+    },
+    "birthday": "1996-13-12",
+    "ip": "205.72.175.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble sport draw party only speech. Heavy thousand most medical. Read account cut fast.",
+        "bio": "Ground nothing realize summer never start. Understand back whether cause a sell. Especially ground their see culture letter large perhaps."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
