@@ -1,0 +1,25 @@
+{
+    "name": "Todd Chavez V",
+    "age": 37,
+    "address": {
+        "street": "Melissa Parkways",
+        "city": "East Denise",
+        "state": "Arizona",
+        "zip": "10935"
+    },
+    "contact": {
+        "phone": "+1-936-627-5699x89212",
+        "servicePhone": "800623854"
+    },
+    "birthday": "1988-20-11",
+    "ip": "111.105.9.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Week range firm sell law tonight field. Bed deep different.\nSmile popular level purpose. Whose push within my him seat. Ground term worker campaign him stock.",
+        "bio": "Performance make include environmental. Thing rest myself note. Least movement wish several federal agreement who."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
