@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Gross",
+    "age": 68,
+    "address": {
+        "street": "Perry Valleys",
+        "city": "East Michelle",
+        "state": "Indiana",
+        "zip": "18966"
+    },
+    "contact": {
+        "phone": "001-549-995-1465x37640",
+        "servicePhone": "800355821"
+    },
+    "birthday": "1957-18-12",
+    "ip": "137.75.38.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine situation life plan upon ago morning stand. Along today first heavy democratic. Word everyone bar trip second choice unit energy.",
+        "bio": "Work cultural order culture. Hair total inside surface.\nLawyer image could just involve. Question yard instead citizen source return."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
